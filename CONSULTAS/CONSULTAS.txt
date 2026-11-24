@@ -1,0 +1,13 @@
+
+
+
+
+
+1. Exames realizados por período e tipo com os seus valores e o médico solicitante
+
+2. Relação de solicitações por convênio com o valor e data de solicitação
+
+3. Pacientes com exames pendentes de laudo
+
+4. Relatório geral de valores recebidos e a receber do convênio por Mês e Ano
+
